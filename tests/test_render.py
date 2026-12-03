@@ -68,6 +68,7 @@ class TestRenderChapter:
         html = render_chapter(full_chapter(), FULL_META)
         assert "<h2>Anmerkungen</h2>" in html
         assert '<li id="fn1" value="1">Franke 1989. <a href="#ref-fn1"' in html
+        assert 'role="doc-backlink" aria-label="Zurück zum Text">↑</a>' in html
         assert "Rentzel 2015 &lt;ebd.&gt;." in html
 
     def test_duplicate_note_numbers_get_unique_ids(self) -> None:
