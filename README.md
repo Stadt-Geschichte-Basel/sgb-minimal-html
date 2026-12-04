@@ -9,7 +9,8 @@
 [![Code license](https://img.shields.io/github/license/Stadt-Geschichte-Basel/sgb-minimal-html.svg)](LICENSE-AGPL.md)
 [![Data license](https://img.shields.io/badge/Data%20License-CC%20BY--NC%204.0-blue.svg)](LICENSE-CCBYNC.md)
 
-<!-- [![DOI](https://zenodo.org/badge/GITHUB_REPO_ID.svg)](https://zenodo.org/badge/latestdoi/ZENODO_RECORD) -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24819828.svg)](https://doi.org/10.5281/zenodo.24819828)
+[![Software Heritage](https://archive.softwareheritage.org/badge/origin/https://github.com/Stadt-Geschichte-Basel/sgb-minimal-html/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-minimal-html)
 
 ## Features
 
@@ -111,6 +112,25 @@ quarto preview
 ## Contributing
 
 Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for details, and note our [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Citation
+
+Cite the software as in [CITATION.cff](CITATION.cff). The Concept DOI [10.5281/zenodo.24819828](https://doi.org/10.5281/zenodo.24819828) always resolves to the latest version. Use the version DOI of a release to cite one exact state.
+
+Zenodo offers these metadata exports for the record:
+
+- [BibTeX](https://zenodo.org/record/24819829/export/hx)
+- [CSL](https://zenodo.org/record/24819829/export/csl)
+- [DataCite](https://zenodo.org/record/24819829/export/dcite4)
+- [JSON-LD](https://zenodo.org/record/24819829/export/schemaorg_jsonld)
+
+The Zenodo API returns the metadata of the latest version:
+
+```bash
+curl -i https://zenodo.org/api/records/24819828
+```
+
+The exports above show the release candidate `v1.0.0-rc.1`. The final release will replace them.
 
 ## License
 

@@ -22,6 +22,10 @@ keywords:
   - accessibility
   - Open Monograph Press
 license: AGPL-3.0-only
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24819828
+    description: 'Concept DOI. It resolves to the latest version of the software.'
 version: 1.0.0-rc.1
 date-released: 2026-12-04
 url: 'https://dokumentation.stadtgeschichtebasel.ch/sgb-minimal-html/'
