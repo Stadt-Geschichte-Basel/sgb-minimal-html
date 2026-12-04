@@ -3,9 +3,11 @@ message: 'If you use this software, please cite it as below.'
 type: software
 title: 'sgb-minimal-html'
 abstract: >-
-  Minimal text-only HTML editions of the 79 chapters of the nine-volume series
-  Stadt.Geschichte.Basel. The software extracts the chapter PDFs, publishes the
-  HTML to Open Monograph Press, and prepares the text for Zenodo records.
+  Software that extracts the chapter PDFs of the nine-volume series
+  Stadt.Geschichte.Basel into minimal, text-only HTML, publishes the HTML to
+  Open Monograph Press, and prepares the text for Zenodo records. The code is
+  licensed AGPL-3.0-only. The generated HTML editions in html/ are book content
+  under CC-BY-NC-4.0.
 authors:
   - family-names: 'Mähr'
     given-names: 'Moritz'
@@ -19,10 +21,8 @@ keywords:
   - HTML
   - accessibility
   - Open Monograph Press
-license:
-  - AGPL-3.0-only
-  - CC-BY-NC-4.0
+license: AGPL-3.0-only
 version: 1.0.0-rc.1
-date-released: 2026-12-03
+date-released: 2026-12-04
 url: 'https://dokumentation.stadtgeschichtebasel.ch/sgb-minimal-html/'
 repository-code: 'https://github.com/Stadt-Geschichte-Basel/sgb-minimal-html'
