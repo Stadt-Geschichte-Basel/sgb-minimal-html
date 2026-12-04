@@ -117,17 +117,19 @@ Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for det
 
 Cite the software as in [CITATION.cff](CITATION.cff). The Concept DOI [10.5281/zenodo.24819828](https://doi.org/10.5281/zenodo.24819828) always resolves to the latest version. Use the version DOI of a release to cite one exact state.
 
-Zenodo offers these metadata exports for the record:
-
-- [BibTeX](https://zenodo.org/record/24819828/export/hx)
-- [CSL](https://zenodo.org/record/24819828/export/csl)
-- [DataCite](https://zenodo.org/record/24819828/export/dcite4)
-- [JSON-LD](https://zenodo.org/record/24819828/export/schemaorg_jsonld)
-
-The exports and the API use the Concept DOI record. They always show the latest version. The Zenodo API returns its metadata:
+Zenodo returns the metadata of the latest version in several formats. Use the Concept DOI record and follow the redirect with `-L`:
 
 ```bash
-curl -i https://zenodo.org/api/records/24819828
+# BibTeX
+curl -L -H "Accept: application/x-bibtex" https://zenodo.org/api/records/24819828
+# CSL JSON
+curl -L -H "Accept: application/vnd.citationstyles.csl+json" https://zenodo.org/api/records/24819828
+# DataCite JSON
+curl -L -H "Accept: application/vnd.datacite.datacite+json" https://zenodo.org/api/records/24819828
+# JSON-LD
+curl -L -H "Accept: application/ld+json" https://zenodo.org/api/records/24819828
+# Zenodo JSON
+curl -L https://zenodo.org/api/records/24819828
 ```
 
 ## License
