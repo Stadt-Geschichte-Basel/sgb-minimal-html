@@ -1,12 +1,28 @@
 cff-version: 1.2.0
 message: 'If you use this software, please cite it as below.'
+type: software
+title: 'sgb-minimal-html'
+abstract: >-
+  Minimal text-only HTML editions of the 79 chapters of the nine-volume series
+  Stadt.Geschichte.Basel. The software extracts the chapter PDFs, publishes the
+  HTML to Open Monograph Press, and prepares the text for Zenodo records.
 authors:
   - family-names: 'Mähr'
     given-names: 'Moritz'
     orcid: 'https://orcid.org/0000-0002-1367-1618'
     affiliation: 'University of Basel'
-    email: 'moritz.maehr@unibas.ch'
-title: 'sgb-minimal-html'
-version: 0.1.0
-date-released: 2026-07-07
-url: 'https://github.com/Stadt-Geschichte-Basel/sgb-minimal-html'
+    email: 'moritz.maehr@gmail.com'
+keywords:
+  - Basel
+  - Stadt.Geschichte.Basel
+  - urban history
+  - HTML
+  - accessibility
+  - Open Monograph Press
+license:
+  - AGPL-3.0-only
+  - CC-BY-NC-4.0
+version: 1.0.0-rc.1
+date-released: 2026-12-03
+url: 'https://dokumentation.stadtgeschichtebasel.ch/sgb-minimal-html/'
+repository-code: 'https://github.com/Stadt-Geschichte-Basel/sgb-minimal-html'

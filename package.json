@@ -1,7 +1,7 @@
 {
 	"name": "sgb-minimal-html",
 	"description": "Minimal text-only HTML editions of the Stadt.Geschichte.Basel chapters, generated from the chapter PDFs and published to Open Monograph Press.",
-	"author": "Moritz Mähr <moritz.maehr@unibas.ch>",
+	"author": "Moritz Mähr <moritz.maehr@gmail.com>",
 	"url": "https://github.com/Stadt-Geschichte-Basel/sgb-minimal-html/issues",
 	"license": "AGPL-3.0",
 	"scripts": {
