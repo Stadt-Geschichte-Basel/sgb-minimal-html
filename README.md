@@ -114,5 +114,7 @@ Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for det
 
 ## License
 
+The repository holds two kinds of material. The licenses apply as follows.
+
 - **Code**: [GNU Affero General Public License v3.0](LICENSE-AGPL.md)
 - **Content** (generated HTML editions): [Creative Commons Attribution-NonCommercial 4.0 International](LICENSE-CCBYNC.md), © Stadt.Geschichte.Basel / Christoph Merian Verlag
