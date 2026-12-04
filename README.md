@@ -9,7 +9,8 @@
 [![Code license](https://img.shields.io/github/license/Stadt-Geschichte-Basel/sgb-minimal-html.svg)](LICENSE-AGPL.md)
 [![Data license](https://img.shields.io/badge/Data%20License-CC%20BY--NC%204.0-blue.svg)](LICENSE-CCBYNC.md)
 
-<!-- [![DOI](https://zenodo.org/badge/GITHUB_REPO_ID.svg)](https://zenodo.org/badge/latestdoi/ZENODO_RECORD) -->
+[![DOI](https://zenodo.org/badge/1291834695.svg)](https://doi.org/10.5281/zenodo.24819828)
+[![Software Heritage](https://archive.softwareheritage.org/badge/origin/https://github.com/Stadt-Geschichte-Basel/sgb-minimal-html/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-minimal-html)
 
 ## Features
 
@@ -111,6 +112,25 @@ quarto preview
 ## Contributing
 
 Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for details, and note our [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Citation
+
+Cite the software as in [CITATION.cff](CITATION.cff). The Concept DOI [10.5281/zenodo.24819828](https://doi.org/10.5281/zenodo.24819828) always resolves to the latest version. Use the version DOI of a release to cite one exact state.
+
+Zenodo returns the metadata of the latest version in several formats. Use the Concept DOI record and follow the redirect with `-L`:
+
+```bash
+# BibTeX
+curl -L -H "Accept: application/x-bibtex" https://zenodo.org/api/records/24819828
+# CSL JSON
+curl -L -H "Accept: application/vnd.citationstyles.csl+json" https://zenodo.org/api/records/24819828
+# DataCite JSON
+curl -L -H "Accept: application/vnd.datacite.datacite+json" https://zenodo.org/api/records/24819828
+# JSON-LD
+curl -L -H "Accept: application/ld+json" https://zenodo.org/api/records/24819828
+# Zenodo JSON
+curl -L https://zenodo.org/api/records/24819828
+```
 
 ## License
 

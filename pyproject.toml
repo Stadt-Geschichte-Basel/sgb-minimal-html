@@ -1,6 +1,6 @@
 [project]
 name = "sgb-html"
-version = "1.0.0rc1"
+version = "1.0.0"
 description = "Minimal text-only HTML chapter editions for Stadt.Geschichte.Basel, generated from the chapter PDFs and published to Open Monograph Press"
 authors = [
     { name = "Moritz Mähr", email = "14755525+maehr@users.noreply.github.com" }
