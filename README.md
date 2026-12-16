@@ -12,6 +12,20 @@
 [![DOI](https://zenodo.org/badge/1291834695.svg)](https://doi.org/10.5281/zenodo.24819828)
 [![Software Heritage](https://archive.softwareheritage.org/badge/origin/https://github.com/Stadt-Geschichte-Basel/sgb-minimal-html/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/Stadt-Geschichte-Basel/sgb-minimal-html)
 
+## Archive and reuse
+
+This software converts the Stadt.Geschichte.Basel chapter PDFs into minimal HTML editions.
+
+- **Status:** The project closes on 31 December 2026. This repository is a read-only archive.
+- **Final release:** [v1.0.0](https://github.com/Stadt-Geschichte-Basel/sgb-minimal-html/releases/tag/v1.0.0). Concept DOI: [10.5281/zenodo.24819828](https://doi.org/10.5281/zenodo.24819828). Documentation commits on `main` after v1.0.0 do not change this release.
+- **Obtain:** Download the release from GitHub or Zenodo. You may fork the repository under the licences below.
+- **Cite:** Use [CITATION.cff](CITATION.cff).
+- **Install and use:** See [Installation](#installation) and [Usage](#usage). The upload commands need OMP credentials. Third parties do not have these credentials. The commands are historical.
+- **Dependencies and limits:** The tool needs Python 3.13 or higher, uv, and the chapter PDFs. The PDFs are not in this repository. The tool relies on the typography of the printed series.
+- **Licences:** The software is AGPL-3.0-only. The included book content is CC BY-NC 4.0. It is preserved and not relicensed. The vendored `sgb-theme` includes Euclid Circular B fonts. Third parties need their own licence for these fonts.
+- **Accessibility:** The generated HTML editions are text-only. They are an alternative to the PDFs. This project does not claim WCAG conformance. See the [accessibility statement](https://github.com/Stadt-Geschichte-Basel/.github/blob/main/ACCESSIBILITY.md).
+- **Support:** There is no maintenance or support after the closure date. You may write to <info@stadtgeschichtebasel.ch>. This address should work until the end of 2031. A response is not guaranteed.
+
 ## Features
 
 - 📖 **79 chapter editions** across all nine volumes, one self-contained HTML file per chapter
@@ -64,6 +78,8 @@ APIKEY=YOUR_OMP_API_TOKEN
 
 ## Usage
 
+The `upload` and `upload-pdf` commands need an OMP API token. These commands are historical.
+
 Place the chapter PDFs under `pdf/volume-0X/chapters/` (named by DOI suffix), then:
 
 ```bash
@@ -111,7 +127,7 @@ quarto preview
 
 ## Contributing
 
-Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for details, and note our [Code of Conduct](CODE_OF_CONDUCT.md).
+This project has no active maintainers. Issues and pull requests are not reviewed. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Citation
 
@@ -136,5 +152,5 @@ curl -L https://zenodo.org/api/records/24819828
 
 The repository holds two kinds of material. The licenses apply as follows.
 
-- **Code**: [GNU Affero General Public License v3.0](LICENSE-AGPL.md)
+- **Code**: [GNU Affero General Public License v3.0](LICENSE-AGPL.md) (AGPL-3.0-only)
 - **Content** (generated HTML editions): [Creative Commons Attribution-NonCommercial 4.0 International](LICENSE-CCBYNC.md), © Stadt.Geschichte.Basel / Christoph Merian Verlag
