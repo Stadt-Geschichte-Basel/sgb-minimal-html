@@ -16,7 +16,7 @@
 
 This software converts the Stadt.Geschichte.Basel chapter PDFs into minimal HTML editions.
 
-- **Status:** The project closes on 31 December 2026. This repository is a read-only archive.
+- **Status:** The project closed on 31 December 2026. This repository is a read-only archive.
 - **Final release:** [v1.0.0](https://github.com/Stadt-Geschichte-Basel/sgb-minimal-html/releases/tag/v1.0.0). Concept DOI: [10.5281/zenodo.24819828](https://doi.org/10.5281/zenodo.24819828). Documentation commits on `main` after v1.0.0 do not change this release.
 - **Obtain:** Download the release from GitHub or Zenodo. You may fork the repository under the licences below.
 - **Cite:** Use [CITATION.cff](CITATION.cff).
